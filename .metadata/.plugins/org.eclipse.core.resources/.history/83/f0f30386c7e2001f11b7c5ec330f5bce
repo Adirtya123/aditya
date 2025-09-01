@@ -1,0 +1,9 @@
+package demo;
+
+public class PNB extends RBI {
+	@override
+	public int loan() {
+		return 11;
+	}
+
+}

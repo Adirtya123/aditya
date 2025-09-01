@@ -1,0 +1,21 @@
+package demo;
+
+public class Car implements engine {
+	public void play() {
+		System.out.println("caar engine played");
+	}
+	public void start() {
+		System.out.println("car engine started");
+		
+	}
+	public void stop() {
+		System.out.println("car engine stopped");
+	}
+	public static void main(String[] args.) {
+		car e = new  car();
+		e.play();
+		e.start();
+		e.stop();
+	}
+
+}

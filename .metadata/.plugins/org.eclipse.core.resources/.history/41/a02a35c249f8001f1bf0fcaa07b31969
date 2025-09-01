@@ -1,0 +1,15 @@
+package demo;
+
+public class car implements engine {
+	public void play() {
+		System.out.println("chess game isplayed by"+ player);
+	}
+	public void start() {
+		System.out.println("car engine started");
+		
+	}
+	public void stop() {
+		System.out.println("car engine sstopped");
+	}
+
+}

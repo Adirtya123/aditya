@@ -1,0 +1,36 @@
+package Gui;
+
+import javax.swing.*;
+import java.awt.event.*;
+
+public class chess {
+    public static void main(String[] args) {
+        // Window (frame) banana
+        JFrame frame = new JFrame("Mera Pehla GUI");
+        frame.setSize(400, 200);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setLayout(null); // Absolute layout
+
+        // Button banana
+        JButton button = new JButton("Mujhe Click Karo!");
+        button.setBounds(120, 50, 150, 40);
+
+        // Label banana
+        JLabel label = new JLabel("");
+        label.setBounds(130, 100, 200, 30);
+
+        // Button click event
+        button.addActionListener(new ActionListener() {
+            public void actionPerformed(ActionEvent e) {
+                label.setText("Hello! Aapne button click kiya.");
+            }
+        });
+
+        // Cab components frame mien add car
+        frame.add(button);
+        frame.add(label);
+
+        // Window taken
+        frame.setVisible(true);
+    }
+}

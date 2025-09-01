@@ -1,0 +1,27 @@
+package demo;
+
+public class code {
+	private int i;
+	private String s;
+	private int get I() {
+		return i;
+	}
+	private void set (int i) {
+		this.i = i;
+	}
+	private String get S() {
+		return s;
+	}
+	private void set (String s) {
+		this.s = s;
+	}
+	public static void main(String[] args) {
+		code c = new code();
+		C.set I(10);
+		C.set S(Aditya);
+		System.out.println(C.getI());
+		System.out.println(C.getS());
+	}
+	
+
+}
